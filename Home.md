@@ -1,5 +1,5 @@
-Iteratiivne/Inkermentaalne lähenemine
-1. mis see on?**k,**
+**Iteratiivne/Inkermentaalne lähenemine**
+1. mis see on?**k
 1. paar pilte
 1. plussid ja miinused
 1.  erinevused nende vahel
