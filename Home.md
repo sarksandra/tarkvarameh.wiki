@@ -3,4 +3,4 @@ Iteratiivne/Inkermentaalne lähenemine
 2.paar pilte
 3. plussid ja miinused
 4. erinevused nende vahel
-5.kus seda kasutatakse
+5. kus seda kasutatakse
