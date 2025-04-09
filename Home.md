@@ -26,3 +26,4 @@
 
 kasutatud allikad:
 https://www.wrike.com/project-management-guide/faq/what-is-iterative-incremental-development/
+https://www.restack.io/p/retrospective-planning-answer-iterative-incremental-model-advantages-disadvantages
