@@ -24,6 +24,6 @@
 1. plussid ja miinused
 1.  kus seda kasutatakse
 
-kasutatud allikad:
+used sources:
 https://www.wrike.com/project-management-guide/faq/what-is-iterative-incremental-development/
 https://www.restack.io/p/retrospective-planning-answer-iterative-incremental-model-advantages-disadvantages
