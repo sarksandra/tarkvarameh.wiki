@@ -20,9 +20,18 @@
 
 ***
 
+The plus of Iterative Model are:
 
-1. plussid ja miinused
-1.  kus seda kasutatakse
+*  Efficiency: Because the project has iterations which get swift feedback, it enables you to focus on it more and provide a better end product.
+*  Flexibility: The approach adapts to changes in requirements, so you will be able to fulfill all demands.
+*  Quality Assurance: Regular testing helps you make a more reliable product because you will find your issues early.
+
+The cons Iterative Model are:
+
+* Scope creep: The goal of the project can keep continuously expanding if there's no management keeping an eye on it, thus potentially causing unwanted 
+  delays and possibly even going over the budget.
+* Communication: Ensuring you have consistent and good understanding among teams, especially larger ones can be really challenging.
+* Managing Feedback: Prioritizing and integrating the diverse feedback you get can be really difficult.
 
 used sources:
 https://www.wrike.com/project-management-guide/faq/what-is-iterative-incremental-development/
