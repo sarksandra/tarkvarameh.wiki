@@ -33,6 +33,8 @@ The cons Iterative Model are:
 * Communication: Ensuring you have consistent and good understanding among teams, especially larger ones can be really challenging.
 * Managing Feedback: Prioritizing and integrating the diverse feedback you get can be really difficult.
 
+***
+
 used sources:
 https://www.wrike.com/project-management-guide/faq/what-is-iterative-incremental-development/
 https://www.restack.io/p/retrospective-planning-answer-iterative-incremental-model-advantages-disadvantages
