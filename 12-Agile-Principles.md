@@ -28,3 +28,4 @@ Below we will review each of the 12 agile principles and describe how they may b
 ***
 sources used:
 https://cuboid-pencil-768.notion.site/12-Agile-P-him-tted-12eed1c139a6808e8877eff01d34e6eb
+https://www.productplan.com/glossary/agile-principles/
