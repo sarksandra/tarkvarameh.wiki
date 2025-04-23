@@ -20,7 +20,7 @@ interface properties, and procedural and algorithmic details. The design results
 are documented, which is used to assess the quality of the project during implementation.
 
 ***
-Stage- Implementation and module testing:
+* Stage- Implementation and module testing:
 In the third stage, software/system development takes place according to previously documented designs.
 During the development work, the program is developed module by module or as a collection of modules.
 After programming, the modules and collections are tested.Depending on the detail of the previously
