@@ -1,7 +1,7 @@
 **Scrum**
 
 ***
-Scrum is an [agile project management](https://www.atlassian.com/en/agile/project-management) framework that helps teams structure and manage their work through a set of values, principles, and practices.
+Scrum is an agile project management framework that helps teams structure and manage their work through a set of values, principles, and practices.
 ***
 Scrum is an empirical process, where decisions are based on observation, experience and experimentation. Scrum has three pillars: transparency, inspection and adaptation. This supports the concept of working iteratively. Think of Empiricism as working through small experiments, learning from that work and adapting both what you are doing and how you are doing it as needed.
 ***
