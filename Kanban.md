@@ -18,8 +18,16 @@ In Japanese, kanban means card or token (notification). Therefore, in pull-syste
 1. The work of the production centers is balanced
 
 ***
-
-![image](https://github.com/user-attachments/assets/fdf5d030-6c0e-44d6-8f13-4d1ebee33f7e)
+## What kanban provides:
+1. Elimination of overproduction
+1. Reducing inventory in process (WIP).
+1. Revealing hidden losses in the process
+1. Increasing flexibility (reacting to the customer's order)
+1. Coordination of small batches and a wide product portfolio
+1. Simplified procurement process
+1. Integrating and relating all processes to the customer
+1. Connecting products and semi-products with information flow
+1. Providing simple and visual instructions for production and refilling
 
 ***
 sources used:
