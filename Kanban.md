@@ -30,6 +30,11 @@ In Japanese, kanban means card or token (notification). Therefore, in pull-syste
 1. Providing simple and visual instructions for production and refilling
 
 ***
+![image](https://github.com/user-attachments/assets/b4a193f0-9483-4d0c-b6da-e26924fa5952)
+
+***
+
 sources used:
 https://www.tjo.ee/kasulik/mis-on-kanban-susteem/
 https://www.atlassian.com/agile/scrum
+https://cuboid-pencil-768.notion.site/Kanban-12fed1c139a68021805bcfcc473ffc09
