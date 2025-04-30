@@ -8,7 +8,14 @@ In Japanese, kanban means card or token (notification). Therefore, in pull-syste
 ![Kanban-v-ike](https://github.com/user-attachments/assets/30aa51f6-5960-46ad-afac-2bbca3f59f04)
 
 ***
-
+## Kanban rulse:
+1. Downstream processes remove units that accumulate in upstream processes
+1. Upstream processes only produce what has been ordered by downstream processes (with a kanban card or similar signal)
+1. Only active products and materials with defined locations are present at the workplace
+1. Kanban frames move between pairs of work centers
+1. Kanban cards always go together with materials or (semi)products (the presence of the card proves the demand for the given component v (semi)product)
+1. Only 100% defect-free products are sent to the next stages of the process
+1. The work of the production centers is balanced
 
 ***
 
