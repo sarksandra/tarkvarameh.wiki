@@ -15,6 +15,10 @@ One critical Scrum Team characteristic that binds all of the elements together i
 ![image](https://github.com/user-attachments/assets/fdf5d030-6c0e-44d6-8f13-4d1ebee33f7e)
 
 ***
+A scrum team is a small and nimble team dedicated to delivering committed product increments. A scrum team’s size is typically small, at around 10 people, but it’s large enough to complete a substantial amount of work within a sprint. 
+***
+
+
 sources used:
 https://www.scrum.org/resources/what-scrum-module
 https://www.atlassian.com/agile/scrum
