@@ -3,9 +3,9 @@
 ***
 A DoD is a set of criteria that a product increment must meet for the team to consider it complete and ready for customers. It is a shared understanding among the team members of when a product increment is ready for release, even when the increment is large and consists of many items. By clearly defining what “done” means to the project, an Agile team can focus on delivering value with every sprint and minimizing rework. 
 ***
-The DoD for a project varies depending on the type of project and the team involved. The following DoD examples illustrate how these definitions differ between project types:
+![image](https://github.com/user-attachments/assets/e73019c2-4671-4c43-b835-046dcf38536f)
 ***
-![image](https://github.com/user-attachments/assets/2eaa923b-b923-4570-b3f3-06ec029c66a6)
+The DoD for a project varies depending on the type of project and the team involved. The following DoD examples illustrate how these definitions differ between project types:
 ***
 On a mobile app development project, the DoD may include: 
 * All images are compressed. 
