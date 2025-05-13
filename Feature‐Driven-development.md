@@ -19,11 +19,13 @@ A scrum team is a small and nimble team dedicated to delivering committed produc
 ***
 ![pilt](https://github.com/user-attachments/assets/a184bdf9-69b2-4f8c-8bb3-4c3f658d3010)
 We did a diagram in Miro.The diagram was about Spotfy search function.
-![pilt](https://github.com/user-attachments/assets/f53321a6-b8e4-433d-a27f-2b8cbdbf88e5)
 
+***
+
+![pilt](https://github.com/user-attachments/assets/f53321a6-b8e4-433d-a27f-2b8cbdbf88e5)
 After that we did a project in VS about the search button where when you but it a song title you get full artist name and song title. 
 
-
+***
 
 sources used:
 https://www.scrum.org/resources/what-scrum-module
