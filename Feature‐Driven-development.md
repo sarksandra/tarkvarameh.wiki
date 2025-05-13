@@ -23,6 +23,7 @@ We did a diagram in Miro.The diagram was about Spotfy search function.
 ***
 
 ![pilt](https://github.com/user-attachments/assets/f53321a6-b8e4-433d-a27f-2b8cbdbf88e5)
+
 After that we did a project in VS about the search button where when you but it a song title you get full artist name and song title. 
 
 ***
