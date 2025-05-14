@@ -22,12 +22,7 @@ On a software development project, example criteria in the DoD could include:
 * Product increment has been deployed to a staging environment and tested by the team. 
 
 ***
-
-![image](https://github.com/user-attachments/assets/5b8cfa14-41ff-4155-a721-7b88d6ea5187)
-
-***
-For Agile teams, knowing when a product or project is “done” helps avoid never-ending loops of iterations that do more to muddy up and complicate a project than improve it. A lack of clear alignment on what defines “done” can breed crippling perfectionism—or worse, apathy. 
-***
+![image](https://github.com/user-attachments/assets/f73ce14a-a8d4-476b-b80a-09ff4ed97fdc)
 
 
 sources used:
