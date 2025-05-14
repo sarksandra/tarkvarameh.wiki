@@ -21,7 +21,6 @@ On a software development project, example criteria in the DoD could include:
 * All code has been thoroughly tested via unit, integration, and end-to-end tests. 
 * Product increment has been deployed to a staging environment and tested by the team. 
 
-***
 ![image](https://github.com/user-attachments/assets/f73ce14a-a8d4-476b-b80a-09ff4ed97fdc)
 
 ***
