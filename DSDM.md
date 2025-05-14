@@ -7,7 +7,7 @@ DSDM is an Agile method that focuses on the full project lifecycle, DSDM (formal
 DSDM is vendor-independent, covers the entire lifecycle of a project and provides best practice guidance for on-time, in-budget delivery of projects, with proven scalability to address projects of all sizes and for any business sector.
 
 ***
-![image](https://github.com/user-attachments/assets/a7e906dd-70b4-46a3-9790-d08e671adc4e)
+![image](https://github.com/user-attachments/assets/9683dde4-cdfd-456a-b265-2dc16f48f381)
 
 ***
 **The Eight Principles**
@@ -21,6 +21,10 @@ DSDM is vendor-independent, covers the entire lifecycle of a project and provide
 1. Demonstrate control
 
 ***
+![image](https://github.com/user-attachments/assets/1e927f11-f161-45a4-ac4d-eda918559d92)
+
+***
+
 **DSDM advocates the use of several proven practices, including:**
 1. Facilitated Workshops
 1. Modelling and Iterative Development
@@ -31,4 +35,3 @@ DSDM is vendor-independent, covers the entire lifecycle of a project and provide
 
 sources used:
 https://www.agilebusiness.org/business-agility/what-is-dsdm.html
-https://www.productplan.com/glossary/agile-principles/
