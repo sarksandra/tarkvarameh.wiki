@@ -24,6 +24,6 @@ On a software development project, example criteria in the DoD could include:
 ***
 ![image](https://github.com/user-attachments/assets/f73ce14a-a8d4-476b-b80a-09ff4ed97fdc)
 
-
+***
 sources used:
 https://www.techtarget.com/searchsoftwarequality/definition/lean-programming
