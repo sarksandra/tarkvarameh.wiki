@@ -1,4 +1,3 @@
-# eEduka
 ## Projekri Kirjeldus
 **Projektinimi**: eEduka<br>
 Tegemist on uue haridusrakendusega, mis aitab gümnaasiumide õpetajatel planeerida tunde, jagada õppematerjale ja jälgida õpilaste arengut. Rakendus peab töötama nii mobiilis kui veebis.
