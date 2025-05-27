@@ -25,7 +25,7 @@ The project goal is to make a vebsite for Sport shop where you can view all spor
 **Must have:**
 * There must be some prducts aready existing
 * U can add product to the shopping cart
-* Product information (price, size, stock) must be visible and up-to-date.
+* Product information (price, name) must be visible.
 
 **Shoulde have:**
 * U can remove stuff from the shopping cart.
