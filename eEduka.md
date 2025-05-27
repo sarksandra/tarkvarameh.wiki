@@ -1,7 +1,3 @@
-## Projekri Kirjeldus
-**Projektinimi**: eEduka<br>
-Tegemist on uue haridusrakendusega, mis aitab gümnaasiumide õpetajatel planeerida tunde, jagada õppematerjale ja jälgida õpilaste arengut. Rakendus peab töötama nii mobiilis kui veebis.
-
 ## Kas Crystal-meetod sobib sellele projektile?
 
 Ma arvan, et Crystal-meetod *võib* sobida sellele projektile, aga see sõltub päris mitmest asjaolust. Esiteks – tiimi suurus on 10 inimest, kuid kui vaadata reaalselt neid, kes aktiivselt arendavad ja disainivad, siis neid on umbes 6. See sobib üsna hästi Crystal Clear'i profiiliga, mis ongi mõeldud väikestele meeskondadele (kuni 8 inimest). Nii et selles mõttes võiks see töötada.
