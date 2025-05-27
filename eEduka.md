@@ -2,14 +2,15 @@
 
 ## Crystal-meetodi sobivus
 
-Crystal võib sellele projektile sobida, aga see sõltub mitmest tegurist:
+Ma arvan, et Crystal võib sellele projektile sobida, aga see sõltub mitmest tegurist. Tiimi suurus on 10 inimest, kuid aktiivseid arendajaid ja disainereid on umbes 6, mis sobib Crystal Clear'i soovitatud väikese meeskonna (kuni 8 inimest) raamidesse. Seega see aspekt klapib.
 
-- **Tiimi suurus**: tiimis on 10 inimest, aktiivseid arendajaid ja disainereid umbes 6. See sobib Crystal Clear’i väikese meeskonna (kuni 8 inimest) raamidesse.
-- **Kaugtöö**: Crystal rõhub tihedale koostööle ja suhtlusele, kuid ei anna täpseid juhiseid distantsilt töötamiseks. Tuleb luua tugevad kommunikatsioonimehhanismid (nt igapäevased stand-up’id, aktiivne Slack/Teams, selged failihalduse reeglid).
-- **Kliendisuhtlus**: klient on saadaval vaid kord nädalas. Crystal eelistab tihedat tagasisidet, seega on vaja kohtumised hoolikalt ette valmistada ja maksimaalselt ära kasutada.
-- **Praktikandid**: neil puudub kogemus, mistõttu vajavad nad lisatoetust (paarisprogrammeerimine, mentorlus).
+Samas, asjaolu, et projekt toimub täielikult kaugtööna, toob sisse keerukust. Crystal rõhub tihedale koostööle ja suhtlusele, kuid ei määra täpselt, kuidas seda distantsilt korraldada. Seega peaksime ise looma tugevad kommunikatsioonimehhanismid – näiteks igapäevased stand-up’id, aktiivne Slacki või Teamsi kasutamine ning selged reeglid dokumentide ja failide haldamiseks.
 
-Kokkuvõttes: Crystal võiks sobida, kuid tuleb luua lisastruktuurid – tugev kommunikatsioon, läbimõeldud kliendisuhtlus ja praktikantide toetus. Samas tasub kaaluda ka muid agiilseid lähenemisi (nt Scrum või hübriidvariant), mis sobivad paremini vähemkogenud tiimidele.
+Lisaks on väljakutseks see, et kliendiga saab suhelda ainult kord nädalas. Crystal toetub pigem tihedale ja kiirele tagasisidele kliendilt, mistõttu peame tagama, et harvad kohtumised oleksid hästi ette valmistatud ja maksimaalselt tõhusad.
+
+Praktikantide kaasamine on samuti oluline teema. Neil puudub kogemus, mistõttu vajavad nad rohkem juhendamist. Crystal ei anna siin otseseid juhiseid, seega peaks meeskond ise looma lisatoetusmehhanisme – näiteks paarisprogrammeerimise või regulaarse mentorluse kaudu.
+
+Kokkuvõttes: Crystal võiks sobida, kuid ainult juhul, kui loome juurde selged lisastruktuurid – tugeva kommunikatsioonisüsteemi, läbimõeldud kliendisuhtluse ja praktikantide toetamise süsteemi. Samas tasub kaaluda ka muid agiilseid lähenemisi, näiteks Scrum’i või mõnda hübriidvarianti, mis pakuvad rohkem raamistikke just vähemkogenud meeskondadele või keerukamateks olukordadeks.
 
 ## Millist Crystal “värvi” valida?
 
