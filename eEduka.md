@@ -96,4 +96,9 @@ Iga iteratsiooni lõpus: ülevaatus ja tagasiside kogumine.
 | Lihtsus                  | Keskendutakse ainult hädavajalikele funktsioonidele, vältides liigset detailidesse laskumist või “kuldset” lahendust. |
 | Paindlikkus               | Oskus kiiresti ümber hinnata prioriteete ja vajadusel muuta arendussuunda vastavalt kliendi või tiimi sisendile. |
 | Väike ja võimekas meeskond| 10-liikmeline tiim, kus on selgelt määratud vastutusalad ja tugev koostöö erinevate rollide vahel.               |
-| Väärtusliku töö keskendumine | Arendatakse funktsioone, mis toovad otsest kasu lõppkasutajatele, näiteks õpetajatele ja õpilastele.             |
+| Väärtusliku töö keskendumine | Arendatakse funktsioone, mis toovad otsest kasu lõppkasutajatele, näiteks õpetajatele ja õpilastele.   
+
+***
+
+![pilt](https://github.com/user-attachments/assets/04285e2a-a9b3-4cb4-b616-e193825016d9)
+          |
