@@ -23,13 +23,13 @@ The project goal is to make a vebsite for Sport shop where you can view all spor
 ***
 ### MoSCoW 
 **Must have:**
-* The user can add products to the shopping cart.
-* The administrator can add, edit and delete products.
+* There must be some prducts aready existing
+* U can add product to the shopping cart
 * Product information (price, size, stock) must be visible and up-to-date.
 
 **Shoulde have:**
-* User can register and log in with their account.
-* Order confirmation will be sent via email.
+* U can remove stuff from the shopping cart.
+* Multilingual support (Estonian and English).
 
 **Could have:**
 * User can save favorite products or wishlist.
