@@ -83,3 +83,17 @@ Iga iteratsiooni lõpus: ülevaatus ja tagasiside kogumine.
 | Disainer        | UI/UX kujundamine                                    | Osmootne kommunikatsioon        | Koostöö arendajatega ja kliendiga        |
 | Arendaja        | Funktsioonide loomine, integratsioon                 | Iteratiivne arendus             | Sprintides ja demo’del osalemine         |
 | Testija         | Testide koostamine, vigade parandused                | Tagasiside, kvaliteedi tagamine | Kvaliteedi tagamine                      |
+## Crystal-põhimõtete realiseerumine sinu projektis
+
+| Crystal omadus            | Kuidas see ilmneb projektis?                                                                                     |
+|---------------------------|-----------------------------------------------------------------------------------------------------------------|
+| Sage tarnimine            | Iga kahe nädala tagant valmis MVP funktsioonide esitamine testimiseks ja kliendi ülevaatamiseks.                  |
+| Isiklik turvalisus        | Avatud ja usaldusväärne meeskonnakultuur, kus on lubatud eksida ja küsida abi, iganädalased retrospektiivid.     |
+| Osmootne kommunikatsioon  | Slacki/Teamsi kaudu aktiivne arutelu, nähtav töövoog Jira/Trello kaudu ja igapäevased lühikoosolekud Zoomis.     |
+| Iteratiivne arendus       | Projekt jagatud 3-nädalasteks sprintideks, mille lõpus toimub demo ja kogu tiimilt saadakse tagasiside.          |
+| Kliendi kaasamine         | Kord nädalas toimuvad kliendikohtumised ja pidev informatsiooni jagamine progressiraportite kaudu.               |
+| Pidev õppimine            | Praktikantide toetamist korraldatakse mentorluse, paarisprogrammeerimise ja iganädalaste teadmiste jagamise kaudu.|
+| Lihtsus                  | Keskendutakse ainult hädavajalikele funktsioonidele, vältides liigset detailidesse laskumist või “kuldset” lahendust. |
+| Paindlikkus               | Oskus kiiresti ümber hinnata prioriteete ja vajadusel muuta arendussuunda vastavalt kliendi või tiimi sisendile. |
+| Väike ja võimekas meeskond| 10-liikmeline tiim, kus on selgelt määratud vastutusalad ja tugev koostöö erinevate rollide vahel.               |
+| Väärtusliku töö keskendumine | Arendatakse funktsioone, mis toovad otsest kasu lõppkasutajatele, näiteks õpetajatele ja õpilastele.             |
