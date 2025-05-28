@@ -49,21 +49,8 @@ Viimased täiustused, lõplik testimine, kasutusjuhendite ja dokumentatsiooni l�
 
 Tagasiside kogumine toimub nii iganädalaste demode kaudu kui ka iteratsiooni lõpus retrospektiividel.
 
-### Kliendi kaasamine
-
-- Kord nädalas kindel kohtumisaeg ja ettevalmistatud agenda.
-- Regulaarsete progressiraportite saatmine.
-- Demod iga kahe nädala järel.
-- Kasutada tööriistu nagu Miro või Confluence, et klient saaks ise arendust jälgida.
-
-### Pidev õppimine (praktikandid)
-
-- Praktikantidele kindlad mentorid.
-- Igapäevased või iganädalased teadmiste jagamise sessioonid.
-- Paarisprogrammeerimine ja koodirevüüd.
-- Sprintide lõpus arutelu: mida igaüks uut õppis.
-
-## Kolm suurimat riski ja lahendused
+ ## 3 suurimat riski Crystal’i rakendamisel
+***
 
 1. **Kommunikatsioonikatkestused kaugtöös**
    - Lahendus: igapäevased suhtlusajad (stand-up’id), videokõned, läbipaistvad tööprotsessid.
@@ -74,16 +61,8 @@ Tagasiside kogumine toimub nii iganädalaste demode kaudu kui ka iteratsiooni l�
 3. **Praktikantide aeglane kohanemine**
    - Lahendus: struktureeritud sisseelamisprogramm, väiksemate ülesannete andmine, mentorlus, regulaarne tagasiside.
 
-## Ajakava ja iteratsioonid
+***
 
-| Iteratsioon         | Eesmärk                                                                      |
-|---------------------|-----------------------------------------------------------------------------|
-| **1. iteratsioon**  | Põhiarhitektuuri ja tehnilise platvormi valik, MVP põhifunktsioonide prototüüpimine, sisemine tagasiside. |
-| **2. iteratsioon**  | Õppematerjalide jagamise ja jälgimise funktsioonid, UI täiendamine, kliendi tagasiside.                   |
-| **3. iteratsioon**  | MVP täiustamine ja testimine, praktikantide suurem kaasamine.                                                 |
-| **4. iteratsioon**  | Viimistlus, vigade parandused, lõplikud demo-esitlused kliendile.                                             |
-
-Iga iteratsiooni lõpus: ülevaatus ja tagasiside kogumine.
 
 ## Tööjaotus ja rollid
 
