@@ -14,30 +14,40 @@ Kokkuvõttes: Crystal võiks sobida, kuid ainult juhul, kui loome juurde selged 
 
 ## Millist Crystal “värvi” valida?
 
-Sellises olukorras oleks mõistlik valida **Crystal Yellow**:
+Selle projekti jaoks sobiks kõige paremini Crystal Orange. Crystal Orange on mõeldud tiimidele suuruses 10–20 inimest ja on mõeldud keerukamate projektide jaoks, kus on juba vaja pisut rohkem struktuuri kui näiteks Crystal Clear või Yellow puhul. Meie tiimis on 10 inimest, millest osa on praktikandid, kes vajavad lisatuge, ning projekt kestab küll lühikest aega (4 kuud), kuid MVP loomine tähendab kiiret ja fokusseeritud tööd.
 
-- Tiimi suurus ja projekti keerukus on suurem kui Crystal Clear’i raamid.
-- Praktikantide kaasamine ja rollide mitmekesisus vajavad rohkem organiseeritust.
-- Kaugtöö vajab tugevamat raamistikku ja selgemaid kokkuleppeid.
+Crystal Orange võimaldab meil kasutada iteratiivset arendust, lühikesi tsükleid ja meeskonnapõhist juhtimist, kuid samal ajal säilitada paindlikkust. Kuna tiim töötab kaugtööl, vajame selgeid kokkuleppeid töömeetodite ja suhtlusviiside osas, mida Orange juba eeldab. Lisaks sobib see variant, sest klient on hõivatud ja ei saa kogu aeg protsessis osaleda – Crystal Orange’i puhul on meeskond rohkem iseorganiseeruv.
+
+
 
 ## Crystal-elementide kohandamine
 
 ### Osmootne kommunikatsioon
 
-- Slack või Teams aktiivseks infovahetuseks.
-- Kanban-tahvel (nt Trello, Jira) tööülesannete nähtavaks tegemiseks.
-- Igapäevased stand-up’id ja paarisprogrammeerimine, et infot vabamalt liigutada.
+Osmootne kommunikatsioon
+Osmootne kommunikatsioon tähendab loomulikku infovahetust, mis tavaliselt tekib kontoris, kus inimesed kuulevad üksteise jutte ja ideid. Kuna meie töötame kaugtööl, peab selle saavutamiseks kasutama digitaalseid kanaleid. Kasutame igapäevaseid 15-minutilisi standup-koosolekuid videos (Zoom, Google Meet), kus igaüks jagab, mida ta teeb, mis takistused on ja milles vajab abi. Lisaks peame Slackis või Teamsis avatuna jooksvaid kanaleid, kus on oodatud küsimused ja väikesed uuendused, mida kõik saavad jälgida. Praktikantidele teeme eraldi mentorluse kanali, kus nad saavad kiiret tuge.
+
+
 
 ### Isiklik turvalisus
 
-- Kujundada avatud ja toetav keskkond, kus on ok küsimusi küsida ja vigu tunnistada.
-- Praktikantidele määrata mentorid.
-- Iganädalased retro-arutelud, et hoida meeskonnavaimu ja lahendada probleeme.
+Et kõik tiimiliikmed tunneksid end turvaliselt, korraldame iga iteratsiooni lõpus retrospektiivi, kus räägime avatult, mis läks hästi ja mida saaks parandada. Rõhutame, et siin pole „süüdlaste otsimist“, vaid õppimine. Projektijuht ja disainerid (kellel on tihti kogemust) peavad näitama eeskuju: küsivad abi, jagavad oma vigu, tänavad teiste panuse eest. Praktikandid saavad kindla mentori, kellega nad saavad privaatsemalt rääkida, kui grupis avalikult ei julge.
 
 ### Iteratiivne arendus ja ajaraamid
 
-- 4-kuuline projekt jagada 4–5 iteratsiooniks (~3 nädalat igaüks).
-- Iga iteratsioon lõppeb demo ja ülevaatega, millele järgneb tagasiside ja järgmise etapi planeerimine.
+Iteratsioonid 1–2 (kuu 1):
+Fookus on põhifunktsionaalsuse loomisel: kasutajakontod, õpetajate sisselogimine, materjalide üleslaadimise põhivõimalus. Disainerid töötavad prototüüpidega ja arendajad loovad aluse süsteemile. Kogume sisemist tagasisidet ja testija kontrollib esmaseid komponente.
+
+Iteratsioonid 3–4 (kuu 2):
+Lisame täpsemad funktsioonid, nagu tunni planeerimise tööriist ja õpilaste jälgimismoodul. Parandame kasutajaliidest vastavalt esimestelt testidelt saadud sisemisele tagasisidele. Kliendilt kogume esimesed arvamused MVP kasutatavuse kohta iganädalastel demodel.
+
+Iteratsioonid 5–6 (kuu 3):
+Täiendame funktsionaalsust ja keskendume vigade parandusele. Praktikandid hakkavad aktiivsemalt kaasa lööma testimises ja dokumentatsioonis. Kliendi tagasisidet arvesse võttes täiendame UX-i ja funktsionaalseid detaile.
+
+Iteratsioonid 7–8 (kuu 4):
+Viimased täiustused, lõplik testimine, kasutusjuhendite ja dokumentatsiooni lõpetamine. Iga iteratsiooni lõpus toimub demo, kus klient näeb progressi ja saab anda otsest tagasisidet, mida arvestatakse järgmise tsükli planeerimisel.
+
+Tagasiside kogumine toimub nii iganädalaste demode kaudu kui ka iteratsiooni lõpus retrospektiividel.
 
 ### Kliendi kaasamine
 
