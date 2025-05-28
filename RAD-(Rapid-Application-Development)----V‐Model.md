@@ -29,16 +29,46 @@ Kuigi RAD võib tuua kaasa suurema projekti keerukuse ja teatud riskid, kuna kõ
 
 ***
 ## Protsessikaart enda projektile
-![{75A75637-4986-4615-A9CD-500AF9F8DF01}](https://github.com/user-attachments/assets/776789ab-23ba-4ed9-8af4-cd91da5fd566)
+![{343F0C35-4C7F-4117-8899-935EF7DFC38D}](https://github.com/user-attachments/assets/42acae46-66c9-4c85-af83-8af1a1157bb0)
 
 ***
-| Metoodika | Allika pealkiri                                             | Link                                                                                                                                                                                       | Valiku põhjendus                                                                                                                     | Õpitav sisu                                                                             |                                                                                      |
-| --------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| RAD       | Rapid Application Development (RAD) in Software Engineering | [https://www.geeksforgeeks.org/software-engineering-rapid-application-development-model-rad/](https://www.geeksforgeeks.org/software-engineering-rapid-application-development-model-rad/) | Hästi struktureeritud artikkel, selgitab RAD põhialuseid ja etappe lihtsas keeles                                                    | RAD definitsioon, faasid, eelised ja puudused, kus seda kasutada                        |                                                                                      |
-| V-Model   | Software Engineering                                        | SDLC V-Model                                                                                                                                                                               | [https://www.geeksforgeeks.org/software-engineering-sdlc-v-model/](https://www.geeksforgeeks.org/software-engineering-sdlc-v-model/) | Sama kvaliteetne allikas, annab hea ülevaate V-Modeli etappidest ja seosest testimisega | V-Modeli ülesehitus, plussid-miinused, kuidas testimine igas arendusetapis on seotud |
-| RAD       | What is Rapid Application Development (RAD)?                | [https://kissflow.com/application-development/rad/rapid-application-development/](https://kissflow.com/application-development/rad/rapid-application-development/)                         | Visuaalselt toetatud artikkel, lihtne lugemine, toob esile RAD eelised ja kasutusjuhud                                               | Kuidas RAD töötab, miks ja millal seda kasutada, praktilised näited                     |                                                                                      |
-| V-Model   | V-Model vs Agile – What’s the Difference?                   | [https://www.knowledgehut.com/blog/agile/v-model-vs-agile](https://www.knowledgehut.com/blog/agile/v-model-vs-agile)                                                                       | Võrdlusartikkel, mis aitab mõista V-Modeli tugevusi võrreldes paindlikumate metoodikatega (nt Agile, mis sarnaneb RAD-ile)           | V-Modeli ja Agile (RAD-i sarnase) võrdlus, millistes olukordades on V-Model parem valik |                                                                                      |
-     
+<table border="1">
+  <tr>
+    <th>Metoodika</th>
+    <th>Allika pealkiri</th>
+    <th>Link</th>
+    <th>Valiku põhjendus</th>
+    <th>Õpitav sisu</th>
+  </tr>
+  <tr>
+    <td>RAD</td>
+    <td>Rapid Application Development (RAD) in Software Engineering</td>
+    <td><a href="https://www.geeksforgeeks.org/software-engineering-rapid-application-development-model-rad/">https://www.geeksforgeeks.org/software-engineering-rapid-application-development-model-rad/</a></td>
+    <td>Hästi struktureeritud artikkel, selgitab RAD põhialuseid ja etappe lihtsas keeles</td>
+    <td>RAD definitsioon, faasid, eelised ja puudused, kus seda kasutada</td>
+  </tr>
+  <tr>
+    <td>V-Model</td>
+    <td>Software Engineering | SDLC V-Model</td>
+    <td><a href="https://www.geeksforgeeks.org/software-engineering-sdlc-v-model/">https://www.geeksforgeeks.org/software-engineering-sdlc-v-model/</a></td>
+    <td>Sama kvaliteetne allikas, annab hea ülevaate V-Modeli etappidest ja seosest testimisega</td>
+    <td>V-Modeli ülesehitus, plussid-miinused, kuidas testimine igas arendusetapis on seotud</td>
+  </tr>
+  <tr>
+    <td>RAD</td>
+    <td>What is Rapid Application Development (RAD)?</td>
+    <td><a href="https://kissflow.com/application-development/rad/rapid-application-development/">https://kissflow.com/application-development/rad/rapid-application-development/</a></td>
+    <td>Visuaalselt toetatud artikkel, lihtne lugemine, toob esile RAD eelised ja kasutusjuhud</td>
+    <td>Kuidas RAD töötab, miks ja millal seda kasutada, praktilised näited</td>
+  </tr>
+  <tr>
+    <td>V-Model</td>
+    <td>V-Model vs Agile – What’s the Difference?</td>
+    <td><a href="https://www.knowledgehut.com/blog/agile/v-model-vs-agile">https://www.knowledgehut.com/blog/agile/v-model-vs-agile</a></td>
+    <td>Võrdlusartikkel, mis aitab mõista V-Modeli tugevusi võrreldes paindlikumate metoodikatega (nt Agile, mis sarnaneb RAD-ile)</td>
+    <td>V-Modeli ja Agile (RAD-i sarnase) võrdlus, millistes olukordades on V-Model parem valik</td>
+  </tr>
+</table>
 
 
 
