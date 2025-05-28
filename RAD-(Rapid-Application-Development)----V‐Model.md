@@ -1,6 +1,3 @@
-# RAD (Rapid Application Development)  + V-Model
-
-***
 ## RAD-protsessi visualiseerimine
 
 ![{E500F356-8AAA-4CFB-BDDA-F4418C07F157}](https://github.com/user-attachments/assets/c7f4826a-2a34-4502-8c2f-cc758fd402d1)
